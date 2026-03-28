@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Sum Arguments HW</title>
+    
+    <style>
+        button{
+            background-color: lightsalmon;
+            box-shadow: 3px 3px 0px 0px orangered;
+            color: red;
+            padding: 1rem;
+
+        }
+
+       
+    </style>
+</head>
+
+<body>
+
+    <p id="demo"></p>
+    <button onclick="displaySum()">Display Arguments</button>
+
+    <script>
+        function sumAll() {
+            var sum = 0
+            for (i = 0; i < arguments.length; i++) {
+            sum += arguments[i];
+            return sum;
+        }
+        }
+
+        
+
+        function displaySum() {
+            document.getElementById("demo").innerHTML = sumAll(123, 456, 789, 10, 11);
+            var value1 = Math.sin(10);
+            document.write("Sin 10 is = " + value1 + "<br>");
+            var value2 = Math.cos(10);
+            document.write("Cos 10 is = " + value2 + "<br>");
+            var value3 = Math.tan(10);
+            document.write("Tan 10 is = " + value3 + "<br>");
+        }
+    </script>
+
+</body>
+
+</html>
